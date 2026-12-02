@@ -94,8 +94,8 @@
 
 ### 1. 克隆仓库
 ```bash
-git clone https://github.com/Sibyl-cat/drive.git
-cd drive
+git clone https://github.com/Sibyl-cat/CloudIsle.git
+cd CloudIsle
 ```
 
 ### 2. 准备原生核心库 (`libgojni.so`)
